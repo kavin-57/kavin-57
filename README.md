@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Kavin%20A&fontSize=58&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20-%20Machine%20Learning%20and%20NLP&descAlign=50&descAlignY=58&descSize=18&descColor=d6cffb" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Kavin%20Kishore%20A&fontSize=50&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=Artificial%20Intelligence%20Engineer&descAlign=50&descAlignY=58&descSize=18&descColor=d6cffb" width="100%"/>
 
-<sub>Coimbatore, India</sub>
+**Artificial Intelligence Engineer** @ Information Evolution, Inc. &nbsp;|&nbsp; Coimbatore, India
 
 <p>
 <a href="https://www.linkedin.com/in/kavin-kishore-a-a38015283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -16,11 +16,20 @@
 
 ## About
 
-I got into AI by fixing a broken college project script, and kept going from there. I work on machine learning and NLP, and build the backend systems — APIs, databases, deployments — that carry a model out of a notebook and into something people can actually use.
+I got into AI the unglamorous way — fixing a broken recommendation script for a college project, then falling down the rabbit hole. A few courses and one overengineered chatbot later, I'm now working full-time as an AI Engineer, building intelligent, agentic, and full-stack systems.
 
-- Built an NLP pipeline classifying consumer complaints into categories
-- Built a KNN-based motion detection system for computer vision
-- Comfortable across the stack: data prep, model training, and deploying behind an API
+<br/>
+
+## Experience
+
+**Artificial Intelligence Engineer** — Information Evolution, Inc. *(Aug 2026 – Present)*
+Building AI-driven applications, agentic systems, and scalable full-stack solutions — developing robust APIs, integrating ML models into production, and exploring emerging AI tooling.
+
+<br/>
+
+## Education
+
+**Amrita Vishwa Vidyapeetham** — B.Tech, Computer Engineering *(2022 – 2026)*
 
 <br/>
 
@@ -45,18 +54,6 @@ I got into AI by fixing a broken college project script, and kept going from the
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=kavin-57&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="70%" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavin-57&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=ffffff" width="97%"/>
-
-</div>
-
-<br/>
-
-## Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kavin-57&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
 </div>
 
 <br/>
