@@ -20,19 +20,6 @@ I got into AI the unglamorous way — fixing a broken recommendation script for 
 
 <br/>
 
-## Experience
-
-**Artificial Intelligence Engineer** — Information Evolution, Inc. *(Aug 2026 – Present)*
-Building AI-driven applications, agentic systems, and scalable full-stack solutions — developing robust APIs, integrating ML models into production, and exploring emerging AI tooling.
-
-<br/>
-
-## Education
-
-**Amrita Vishwa Vidyapeetham** — B.Tech, Computer Engineering *(2022 – 2026)*
-
-<br/>
-
 ## Stack
 
 <div align="center">
