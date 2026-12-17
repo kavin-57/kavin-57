@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:1e1b2e,100:2d2a4a&height=180&section=header&text=Kavin%20A&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=45&descAlign=50&descAlignY=65&desc=AI%20Engineer%20·%20ML%20%26%20NLP&descSize=20&descColor=c9c3e8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Kavin%20A&fontSize=58&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20-%20Machine%20Learning%20and%20NLP&descAlign=50&descAlignY=58&descSize=18&descColor=d6cffb" width="100%"/>
 
 <sub>Coimbatore, India</sub>
 
@@ -28,7 +28,7 @@ I got into AI by fixing a broken college project script, and kept going from the
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,java,spring,ts,mongodb,kubernetes,docker,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,java,spring,ts,mongodb,kubernetes,docker,git&theme=dark&perline=11" />
 
 </div>
 
@@ -41,6 +41,22 @@ I got into AI by fixing a broken college project script, and kept going from the
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kavin-57&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=c9c3e8" />
 <img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavin-57&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=c9c3e8" />
 
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kavin-57&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="70%" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavin-57&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=ffffff" width="97%"/>
+
+</div>
+
+<br/>
+
+## Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=kavin-57&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
 </div>
 
 <br/>
@@ -83,5 +99,5 @@ TypeScript frontend
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:1e1b2e,100:2d2a4a&height=80&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%"/>
 </div>
