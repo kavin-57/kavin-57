@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Kavin%20Kishore%20A&fontSize=50&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=Artificial%20Intelligence%20Engineer&descAlign=50&descAlignY=58&descSize=18&descColor=d6cffb" width="100%"/>
 
-**Artificial Intelligence Engineer** @ Information Evolution, Inc. &nbsp;|&nbsp; Coimbatore, India
+**Artificial Intelligence Engineer** &nbsp;|&nbsp; Coimbatore, India
 
 <p>
 <a href="https://www.linkedin.com/in/kavin-kishore-a-a38015283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
