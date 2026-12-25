@@ -24,22 +24,7 @@ I got into AI the unglamorous way — fixing a broken recommendation script for 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,java,spring,ts,mongodb,kubernetes,docker,git&theme=dark&perline=11" />
-
-</div>
-
-<br/>
-
-## GitHub
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kavin-57&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=c9c3e8" />
-<img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavin-57&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=c9c3e8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kavin-57&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="70%" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,java,spring,ts,react,nodejs,mongodb,postgres,kubernetes,docker,githubactions,git&theme=dark&perline=9" />
 
 </div>
 
@@ -47,38 +32,29 @@ I got into AI the unglamorous way — fixing a broken recommendation script for 
 
 ## Projects
 
-<table>
-<tr>
-<th align="left">AI / ML</th>
-<th align="left">Engineering</th>
-</tr>
-<tr valign="top">
-<td>
+### AI and machine learning
 
-[`MotionDetection_KNN`](https://github.com/kavin-57/MotionDetection_KNN)
-Motion detection with k-Nearest Neighbors
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [milvus-rag-system](https://github.com/kavin-57/milvus-rag-system) | Ask questions about files, web pages and images | Milvus, FastAPI, Streamlit, Hugging Face |
+| [local-llm-rag-chatbot](https://github.com/kavin-57/local-llm-rag-chatbot) | Document Q&A that runs on your own computer | Ollama, FAISS, FastAPI, Next.js |
+| [rag-chatbot](https://github.com/kavin-57/rag-chatbot) | A smaller local document Q&A app | Ollama, ChromaDB, FastAPI |
+| [wine-quality-prediction](https://github.com/kavin-57/wine-quality-prediction) | Predicts good wine from lab measurements | scikit-learn, FastAPI |
+| [covid-detect](https://github.com/kavin-57/covid-detect) | Chest X-ray classification (learning project) | TensorFlow, Streamlit |
+| [motion-detection-knn](https://github.com/kavin-57/motion-detection-knn) | Motion detection with k-Nearest Neighbors | Python |
+| [task-5-consumer-complaint-classification](https://github.com/kavin-57/task-5-consumer-complaint-classification) | Sorts consumer complaints into four categories | Python, machine learning |
 
-[`consumer-complaint-classification`](https://github.com/kavin-57/task-5-consumer-complaint-classification)
-Text classification of consumer complaints
+### Software engineering
 
-[`DSA_ASSIGNMENT`](https://github.com/kavin-57/DSA_ASSIGNMENT)
-Data structures & algorithms
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [task3-frontend](https://github.com/kavin-57/task3-frontend) | Task manager with a React UI, Java API and CI/CD | TypeScript, Spring Boot, GitHub Actions |
+| [task2-Kubernetes](https://github.com/kavin-57/task2-Kubernetes) | Runs each task's command in a short-lived pod | Java, Kubernetes, MongoDB |
+| [task1-taskrunner](https://github.com/kavin-57/task1-taskrunner) | REST API for storing and running tasks | Spring Boot, MongoDB |
+| [github-repo-tracker](https://github.com/kavin-57/github-repo-tracker) | Saves GitHub repository statistics | FastAPI, PostgreSQL |
+| [collaborative-drawing-canvas](https://github.com/kavin-57/collaborative-drawing-canvas) | Draw together in real time | Node.js, WebSockets |
 
-</td>
-<td>
-
-[`task1-taskrunner`](https://github.com/kavin-57/task1-taskrunner)
-Spring Boot REST API with MongoDB
-
-[`task2-Kubernetes`](https://github.com/kavin-57/task2-Kubernetes)
-Kubernetes deployment
-
-[`task3-frontend`](https://github.com/kavin-57/task3-frontend)
-TypeScript frontend
-
-</td>
-</tr>
-</table>
+Also: [data structures and algorithms practice](https://github.com/kavin-57/DSA_ASSIGNMENT).
 
 <br/>
 
